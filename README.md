@@ -24,7 +24,7 @@ $$
 
 ---
 
-## ✨ Features
+## Features
 
 * Implementation of the **Jacobi rotation algorithm** for symmetric matrices.
 * Numerical computation of **eigenvalues and eigenvectors**.
@@ -38,7 +38,7 @@ $$
 
 ---
 
-## ⚙️ Mathematical Background
+## Mathematical Background
 
 ### Jacobi Method
 
@@ -78,7 +78,7 @@ The eigenvectors are obtained by accumulating the sequence of orthogonal rotatio
 
 ---
 
-## 🌀 Application: Coupled Mass-Spring System
+## Application: Coupled Mass-Spring System
 
 The algorithm is applied to a system consisting of four coupled masses connected by springs.
 
@@ -161,7 +161,7 @@ The tolerance controls when the iterative diagonalization is considered converge
 
 ---
 
-## 🧮 Implementation
+## Implementation
 
 The program is divided into three main components.
 
@@ -208,7 +208,7 @@ The result is considered valid when the residual is smaller than the specified n
 
 ---
 
-## 📊 Output
+## Output
 
 The program reports:
 
@@ -226,7 +226,7 @@ $$
 
 ---
 
-## 📚 Numerical Method
+## Numerical Method
 
 The Jacobi method is particularly suitable for real symmetric matrices because each transformation is orthogonal and preserves the eigenvalues of the matrix.
 
@@ -240,7 +240,7 @@ Although more efficient eigensolvers are available in numerical libraries, imple
 
 ---
 
-## 🎯 Purpose
+## Purpose
 
 This project was developed as part of computational and numerical methods applied to physics.
 
@@ -250,8 +250,8 @@ The project combines concepts from **linear algebra, numerical analysis, and cla
 
 ---
 
-## 👤 Author
+## Author
 
 **Mathias Rendón Fernández**
 
-Physics student interested in computational physics, numerical methods, and scientific computing.
+Physics student — Universidad Autónoma de Madrid
